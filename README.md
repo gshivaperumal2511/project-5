@@ -29,7 +29,6 @@ Backend: Node.js / Django / Spring Boot
 Database: MySQL / MongoDB
 🚀 Installation
 Clone the repository:
-git clone https://github.com/your-username/healthcare-system.git
 Navigate to the project folder:
 cd healthcare-system
 Install dependencies:
